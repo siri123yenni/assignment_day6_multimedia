@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <center><h1>Forms part-2(input attributes)</h1></center>
+    <form>
+      <label>firstname:</label>
+      <input type="text" /><br /><br />
+      <label>password:</label>
+      <input type="password" /><br /><br />
+      <label>email:</label>
+      <input type="email" /><br /><br />
+      <label>number:</label>
+      <input type="number" /><br /><br />
+      <label>mobilenumber:</label>
+      <input type="tel" value="+91" disabled size="1" />
+      <input type="tel" /><br /><br />
+      <label>choose color:</label>
+      <input type="color" /><br /><br />
+      <label>price range:</label>
+      <input type="range" min="0" max="100" step="20" /><br /><br />
+
+      <!-- radio,checkbox,select,fieldset.submit,reset,resume,textarea-->
+
+      <label for="gender">gender:</label>
+      <input type="radio" name="gender" />male
+      <input type="radio" name="gender" />female <br /><br />
+      <label>languages:</label>
+      <input type="checkbox" />telugu <input type="checkbox" />maths
+      <input type="checkbox" />science
+      <input type="checkbox" />social<br /><br />
+      <label>select state:</label>
+      <select name="states" id="">
+        <option value="ap">ap</option>
+        <option value="telangana">telangana</option>
+        <option value="karnataka">karnataka</option>
+        <option value="thamilanadi">thamilanadi</option>
+        <option value="kerala">kerala</option></select
+      ><br /><br />
+      <label>address:</label>
+      <textarea name="" id="" rows="10" cols="20"></textarea><br /><br />
+      <fieldset>
+        <legend>personal info</legend>
+        <label>firstname:</label>
+        <input type="text" /><br /><br />
+        <label>password:</label>
+        <input type="password" /><br /><br />
+        <label>email:</label>
+        <input type="email" /><br /><br />
+      </fieldset>
+      <br /><br />
+      <label for="">upload resume:</label><br /><br />
+      <input type="file" /><br /><br />
+      <label>date:</label>
+      <input type="date" />
+      <label>month:</label>
+      <input type="month" />
+      <label>time:</label>
+      <input type="time" />
+      <label>datetime:</label>
+      <input type="datetime-local" />
+      <input type="submit" /><br /><br />
+      <input type="reset" />
+    </form>
+  </body>
+</html>
